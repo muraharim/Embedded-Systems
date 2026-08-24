@@ -19,51 +19,51 @@ __section(".gnu.linkonce.this_module") = {
 static const struct modversion_info ____versions[]
 __used __section("__versions") = {
 	{ 0x0bc5fb0d, "unregister_chrdev_region" },
-	{ 0x546c19d9, "validate_usercopy_range" },
+	{ 0x5cb46e6d, "validate_usercopy_range" },
 	{ 0xa61fd7aa, "__check_object_size" },
 	{ 0x092a35a2, "_copy_from_user" },
-	{ 0x16ab4215, "__wake_up" },
+	{ 0x68a1b6c6, "__wake_up" },
 	{ 0xbd03ed67, "__ref_stack_chk_guard" },
 	{ 0x7851be11, "__SCT__might_resched" },
-	{ 0x092a35a2, "_copy_to_user" },
 	{ 0x7a5ffe84, "init_wait_entry" },
 	{ 0xd272d446, "schedule" },
-	{ 0x0db8d68d, "prepare_to_wait_event" },
-	{ 0xc87f4bab, "finish_wait" },
+	{ 0xc281f1fb, "prepare_to_wait_event" },
+	{ 0xb730487b, "finish_wait" },
+	{ 0x092a35a2, "_copy_to_user" },
 	{ 0xd272d446, "__stack_chk_fail" },
-	{ 0x4e54d6ac, "cdev_del" },
+	{ 0x73634a54, "cdev_del" },
 	{ 0xd272d446, "__fentry__" },
 	{ 0xe8213e80, "_printk" },
 	{ 0xd272d446, "__x86_return_thunk" },
 	{ 0xc5bd6261, "register_chrdev_region" },
-	{ 0xd5f66efd, "cdev_init" },
-	{ 0x8ea73856, "cdev_add" },
-	{ 0xbebe66ff, "module_layout" },
+	{ 0xd9324140, "cdev_init" },
+	{ 0x45d300cd, "cdev_add" },
+	{ 0xe9196a28, "module_layout" },
 };
 
 static const u32 ____version_ext_crcs[]
 __used __section("__version_ext_crcs") = {
 	0x0bc5fb0d,
-	0x546c19d9,
+	0x5cb46e6d,
 	0xa61fd7aa,
 	0x092a35a2,
-	0x16ab4215,
+	0x68a1b6c6,
 	0xbd03ed67,
 	0x7851be11,
-	0x092a35a2,
 	0x7a5ffe84,
 	0xd272d446,
-	0x0db8d68d,
-	0xc87f4bab,
+	0xc281f1fb,
+	0xb730487b,
+	0x092a35a2,
 	0xd272d446,
-	0x4e54d6ac,
+	0x73634a54,
 	0xd272d446,
 	0xe8213e80,
 	0xd272d446,
 	0xc5bd6261,
-	0xd5f66efd,
-	0x8ea73856,
-	0xbebe66ff,
+	0xd9324140,
+	0x45d300cd,
+	0xe9196a28,
 };
 static const char ____version_ext_names[]
 __used __section("__version_ext_names") =
@@ -74,11 +74,11 @@ __used __section("__version_ext_names") =
 	"__wake_up\0"
 	"__ref_stack_chk_guard\0"
 	"__SCT__might_resched\0"
-	"_copy_to_user\0"
 	"init_wait_entry\0"
 	"schedule\0"
 	"prepare_to_wait_event\0"
 	"finish_wait\0"
+	"_copy_to_user\0"
 	"__stack_chk_fail\0"
 	"cdev_del\0"
 	"__fentry__\0"

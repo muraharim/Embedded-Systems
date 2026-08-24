@@ -1,15 +1,21 @@
 pipeline {
-  agent any
-  stages {
-    stage('Build') {
-      steps {
-        sh 'gcc sample.c -o sample'
-      }
+    agent any
+
+    stages {
+        stage('Build') {
+            steps {
+                dir('Sample') {
+                    sh 'gcc sample.c -o sample'
+                }
+            }
+        }
+
+        stage('Run') {
+            steps {
+                dir('Sample') {
+                    sh './sample'
+                }
+            }
+        }
     }
-    stage {
-      steps {
-        sh './sample'
-      }
-    }
-  }
 }
